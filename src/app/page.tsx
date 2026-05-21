@@ -31,16 +31,16 @@ export default function LandingPage() {
       <NavbarLayoutFloatingInline
       navItems={[
         {
-          name: "الرئيسية",          id: "hero"},
+          name: "Home",          id: "hero"},
         {
-          name: "من نحن",          id: "about"},
+          name: "About Us",          id: "about"},
         {
-          name: "المنتجات",          id: "products"},
+          name: "Products",          id: "products"},
         {
-          name: "التواصل",          id: "contact"},
+          name: "Contact",          id: "contact"},
       ]}
-      brandName="الشهم الگروب"
-      button={{ text: "تسجيل الدخول", href: "#contact" }}
+      brandName="Al-Shahm Group"
+      button={{ text: "Sign In", href: "#contact" }}
     />
   </div>
 
@@ -48,16 +48,16 @@ export default function LandingPage() {
       <HeroBillboard
       background={{
         variant: "gradient-bars"}}
-      title="الشهم الگروب: وجهتكم الأولى للمنتجات الغذائية والترفيه"
-      description="نقدم لكم تشكيلة واسعة من المواد الغذائية المتميزة، مستلزمات الترفيه، والدخان والسكائر، بأعلى جودة وأفضل الأسعار في قلب بغداد."
+      title="Al-Shahm Group: Your Premier Destination for Food Products & Entertainment"
+      description="We offer a wide selection of premium food products, entertainment supplies, tobacco, and cigarettes, with the highest quality and best prices in the heart of Baghdad."
       buttons={[
         {
-          text: "استعرض المنتجات",          href: "#products"},
+          text: "Browse Products",          href: "#products"},
         {
-          text: "تواصل معنا",          href: "#contact"},
+          text: "Contact Us",          href: "#contact"},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/african-american-employee-preparing-clients-orders_482257-77586.jpg?_wi=1"
-      imageAlt="مستودع شركة الشهم الگروب"
+      imageAlt="Al-Shahm Group Warehouse"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/blurred-shopping-mall_1203-713.jpg",          alt: "Blurred shopping mall"},
@@ -72,15 +72,15 @@ export default function LandingPage() {
       ]}
       marqueeItems={[
         {
-          type: "text",          text: "جودة عالية"},
+          type: "text",          text: "High Quality"},
         {
-          type: "text",          text: "توصيل سريع"},
+          type: "text",          text: "Fast Delivery"},
         {
-          type: "text",          text: "ماركات عالمية"},
+          type: "text",          text: "Global Brands"},
         {
-          type: "text",          text: "أسعار تنافسية"},
+          type: "text",          text: "Competitive Prices"},
         {
-          type: "text",          text: "تنوع كبير"},
+          type: "text",          text: "Huge Variety"},
       ]}
     />
   </div>
@@ -88,10 +88,10 @@ export default function LandingPage() {
   <div id="about" data-section="about">
       <MediaAbout
       useInvertedBackground={false}
-      title="من نحن؟"
-      description="شركة الشهم الگروب هي مؤسسة تجارية رائدة في بغداد، متخصصة في تأمين المنتجات الغذائية الأساسية والفاخرة، بالإضافة إلى مستلزمات الترفيه ومنتجات التدخين والسكائر والاراكيل. نلتزم بمعايير الجودة العالية والخدمة المتميزة لعملائنا."
+      title="About Us"
+      description="Al-Shahm Group is a leading commercial institution in Baghdad, specializing in providing essential and premium food products, entertainment supplies, smoking goods, and cigarettes. We are committed to high quality standards and excellent service for our clients."
       imageSrc="http://img.b2bpic.net/free-photo/vendor-displaying-box-lemons_482257-109956.jpg?_wi=1"
-      imageAlt="فريق شركة الشهم الگروب"
+      imageAlt="Al-Shahm Group Team"
     />
   </div>
 
@@ -103,20 +103,20 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "1",          name: "مواد غذائية متنوعة",          price: "تواصل لمعرفة السعر",          variant: "غذائيات",          imageSrc: "http://img.b2bpic.net/free-photo/top-view-arrangement-healthy-food_23-2148685776.jpg?_wi=1"},
+          id: "1",          name: "Various Food Products",          price: "Contact for Price",          variant: "Food",          imageSrc: "http://img.b2bpic.net/free-photo/top-view-arrangement-healthy-food_23-2148685776.jpg?_wi=1"},
         {
-          id: "2",          name: "مستلزمات ترفيه",          price: "تواصل لمعرفة السعر",          variant: "ترفيه",          imageSrc: "http://img.b2bpic.net/free-photo/hookah-still-life-arrangement_23-2149213281.jpg?_wi=1"},
+          id: "2",          name: "Entertainment Supplies",          price: "Contact for Price",          variant: "Entertainment",          imageSrc: "http://img.b2bpic.net/free-photo/hookah-still-life-arrangement_23-2149213281.jpg?_wi=1"},
         {
-          id: "3",          name: "وجبات خفيفة ومشروبات",          price: "تواصل لمعرفة السعر",          variant: "غذائيات",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-japanese-street-food_23-2149287814.jpg?_wi=1"},
+          id: "3",          name: "Snacks & Drinks",          price: "Contact for Price",          variant: "Food",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-japanese-street-food_23-2149287814.jpg?_wi=1"},
         {
-          id: "4",          name: "مستلزمات الاراكيل",          price: "تواصل لمعرفة السعر",          variant: "تدخين",          imageSrc: "http://img.b2bpic.net/free-photo/bearded-relaxed-man-is-sitting-armchair-smoking-hookah-near-fireplace_613910-21365.jpg"},
+          id: "4",          name: "Hookah Accessories",          price: "Contact for Price",          variant: "Smoking",          imageSrc: "http://img.b2bpic.net/free-photo/bearded-relaxed-man-is-sitting-armchair-smoking-hookah-near-fireplace_613910-21365.jpg"},
         {
-          id: "5",          name: "سكائر عالمية",          price: "تواصل لمعرفة السعر",          variant: "تدخين",          imageSrc: "http://img.b2bpic.net/free-photo/manual-worker-with-face-mask-working-carpentry-warehouse-coronavirus-pandemic_637285-11777.jpg"},
+          id: "5",          name: "Global Cigarettes",          price: "Contact for Price",          variant: "Smoking",          imageSrc: "http://img.b2bpic.net/free-photo/manual-worker-with-face-mask-working-carpentry-warehouse-coronavirus-pandemic_637285-11777.jpg"},
         {
-          id: "6",          name: "منتجات بالجملة",          price: "تواصل لمعرفة السعر",          variant: "عام",          imageSrc: "http://img.b2bpic.net/free-photo/virtual-reality-headset-popcorn_23-2148912758.jpg"},
+          id: "6",          name: "Wholesale Products",          price: "Contact for Price",          variant: "General",          imageSrc: "http://img.b2bpic.net/free-photo/virtual-reality-headset-popcorn_23-2148912758.jpg"},
       ]}
-      title="منتجاتنا"
-      description="نقدم قائمة متنوعة من المنتجات تلبي كافة احتياجات السوق بأسعار تنافسية وماركات عالمية."
+      title="Our Products"
+      description="We provide a diverse list of products that meet all market needs with competitive prices and global brands."
     />
   </div>
 
@@ -125,9 +125,9 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       names={[
-        "شركة الشهم التجارية",        "غذائيات العراق",        "مستلزمات الترفيه العالمية",        "سكائر النخبة",        "تجارة الاراكيل"]}
-      title="شركاؤنا ووكالاتنا"
-      description="نفخر بتعاوننا مع كبرى الشركات العالمية والمحلية."
+        "Al-Shahm Trading",        "Iraq Foods",        "Global Entertainment",        "Elite Cigarettes",        "Hookah Trading"]}
+      title="Our Partners & Agencies"
+      description="We are proud to collaborate with major global and local companies."
     />
   </div>
 
@@ -137,18 +137,18 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "1",          name: "أحمد علي",          date: "2024-10-01",          title: "صاحب متجر",          quote: "خدمة ممتازة ومنتجات ذات جودة عالية جداً، التعامل مع الشهم الگروب سهل للغاية.",          tag: "تجارة",          avatarSrc: "http://img.b2bpic.net/free-photo/middle-eastern-customer-holds-points-glass-jar-filled-with-certain-organic-food-product-while-another-man-gestures-thumbs-up-grocery-store-also-store-was-black-woman-looking-around_482257-74051.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/african-american-employee-preparing-clients-orders_482257-77586.jpg?_wi=2",          imageAlt: "smiling satisfied business partner"},
+          id: "1",          name: "Ahmed Ali",          date: "2024-10-01",          title: "Store Owner",          quote: "Excellent service and very high quality products. Dealing with Al-Shahm Group is very easy.",          tag: "Trade",          avatarSrc: "http://img.b2bpic.net/free-photo/middle-eastern-customer-holds-points-glass-jar-filled-with-certain-organic-food-product-while-another-man-gestures-thumbs-up-grocery-store-also-store-was-black-woman-looking-around_482257-74051.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/african-american-employee-preparing-clients-orders_482257-77586.jpg?_wi=2",          imageAlt: "smiling satisfied business partner"},
         {
-          id: "2",          name: "سارة محمد",          date: "2024-09-15",          title: "مديرة مشتريات",          quote: "أفضل أسعار وتشكيلة منتجات في بغداد، ملتزمون جداً في مواعيد التوصيل.",          tag: "أعمال",          avatarSrc: "http://img.b2bpic.net/free-photo/side-view-smiling-young-barber-wearing-gray-apron-holding-comb-scissor-looking-something-right-side-blue-color-background_140725-155135.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/vendor-displaying-box-lemons_482257-109956.jpg?_wi=2",          imageAlt: "smiling satisfied business partner"},
+          id: "2",          name: "Sara Mohamed",          date: "2024-09-15",          title: "Purchasing Manager",          quote: "Best prices and variety in Baghdad. Very committed to delivery schedules.",          tag: "Business",          avatarSrc: "http://img.b2bpic.net/free-photo/side-view-smiling-young-barber-wearing-gray-apron-holding-comb-scissor-looking-something-right-side-blue-color-background_140725-155135.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/vendor-displaying-box-lemons_482257-109956.jpg?_wi=2",          imageAlt: "smiling satisfied business partner"},
         {
-          id: "3",          name: "خالد محمود",          date: "2024-08-20",          title: "صاحب كافيه",          quote: "مستلزمات الأراكيل التي يوفرونها هي الأفضل في السوق حالياً.",          tag: "ترفيه",          avatarSrc: "http://img.b2bpic.net/free-photo/business-people-shaking-hands-meeting-room_53876-64863.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/top-view-arrangement-healthy-food_23-2148685776.jpg?_wi=2",          imageAlt: "smiling satisfied business partner"},
+          id: "3",          name: "Khalid Mahmoud",          date: "2024-08-20",          title: "Cafe Owner",          quote: "The hookah supplies they provide are the best in the market right now.",          tag: "Entertainment",          avatarSrc: "http://img.b2bpic.net/free-photo/business-people-shaking-hands-meeting-room_53876-64863.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/top-view-arrangement-healthy-food_23-2148685776.jpg?_wi=2",          imageAlt: "smiling satisfied business partner"},
         {
-          id: "4",          name: "ليلى حسن",          date: "2024-07-10",          title: "مسؤولة تسويق",          quote: "تنوع رهيب في السكائر والمنتجات، لا أجد هذا التنوع في مكان آخر.",          tag: "تجارة",          avatarSrc: "http://img.b2bpic.net/free-photo/girl-red-holding-hot-chili-peppers-fruits-store_627829-9467.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/hookah-still-life-arrangement_23-2149213281.jpg?_wi=2",          imageAlt: "smiling satisfied business partner"},
+          id: "4",          name: "Laila Hassan",          date: "2024-07-10",          title: "Marketing Manager",          quote: "Tremendous variety of cigarettes and products. I cannot find this variety anywhere else.",          tag: "Trade",          avatarSrc: "http://img.b2bpic.net/free-photo/girl-red-holding-hot-chili-peppers-fruits-store_627829-9467.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/hookah-still-life-arrangement_23-2149213281.jpg?_wi=2",          imageAlt: "smiling satisfied business partner"},
         {
-          id: "5",          name: "ياسر إبراهيم",          date: "2024-06-05",          title: "موزع جملة",          quote: "أسعار تنافسية وتعامل راقي جداً من كافة موظفي الشهم الگروب.",          tag: "توزيع",          avatarSrc: "http://img.b2bpic.net/free-photo/smiling-wife-looking-her-husband-holding-healthy-salad_23-2148076125.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-japanese-street-food_23-2149287814.jpg?_wi=2",          imageAlt: "smiling satisfied business partner"},
+          id: "5",          name: "Yasser Ibrahim",          date: "2024-06-05",          title: "Wholesale Distributor",          quote: "Competitive prices and very classy treatment from all Al-Shahm Group employees.",          tag: "Distribution",          avatarSrc: "http://img.b2bpic.net/free-photo/smiling-wife-looking-her-husband-holding-healthy-salad_23-2148076125.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-japanese-street-food_23-2149287814.jpg?_wi=2",          imageAlt: "smiling satisfied business partner"},
       ]}
-      title="آراء عملائنا"
-      description="ثقة عملائنا هي الدافع الأساسي لنا لتطوير خدماتنا."
+      title="What Clients Say"
+      description="Our clients' trust is our main motivation to develop our services."
     />
   </div>
 
@@ -158,14 +158,14 @@ export default function LandingPage() {
       useInvertedBackground={false}
       faqs={[
         {
-          id: "1",          title: "هل يتوفر لديكم خدمة توصيل داخل بغداد؟",          content: "نعم، نوفر خدمة توصيل سريعة وآمنة لكافة مناطق بغداد."},
+          id: "1",          title: "Do you offer delivery service inside Baghdad?",          content: "Yes, we provide fast and secure delivery to all areas of Baghdad."},
         {
-          id: "2",          title: "هل يمكنني طلب المنتجات بالجملة؟",          content: "بالتأكيد، نحن متخصصون في توريد الطلبات الكبيرة والبيع بالجملة."},
+          id: "2",          title: "Can I order products wholesale?",          content: "Certainly, we specialize in supplying large orders and wholesale."},
         {
-          id: "3",          title: "كيف يمكنني معرفة أسعار المنتجات؟",          content: "يمكنكم التواصل معنا عبر الموقع أو الاتصال المباشر للحصول على قائمة الأسعار المحدثة."},
+          id: "3",          title: "How can I know product prices?",          content: "You can contact us via the website or direct phone call to get an updated price list."},
       ]}
-      title="الأسئلة الشائعة"
-      description="هل لديك استفسار؟ إليك الإجابات على أكثر الأسئلة تكراراً."
+      title="Frequently Asked Questions"
+      description="Have a question? Here are answers to the most frequently asked questions."
       faqsAnimation="slide-up"
     />
   </div>
@@ -175,39 +175,39 @@ export default function LandingPage() {
       useInvertedBackground={false}
       background={{
         variant: "gradient-bars"}}
-      tag="تواصل معنا"
-      title="هل تود الاستفسار عن منتجاتنا؟"
-      description="لا تتردد في مراسلتنا لأي استفسار أو لطلب قائمة الأسعار الخاصة بنا."
+      tag="Contact Us"
+      title="Do you want to inquire about our products?"
+      description="Feel free to reach out to us for any inquiry or to request our price list."
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterMedia
       imageSrc="http://img.b2bpic.net/free-photo/local-retailer-taking-care-his-business_23-2149349403.jpg"
-      logoText="الشهم الگروب"
+      logoText="Al-Shahm Group"
       columns={[
         {
-          title: "الشركة",          items: [
+          title: "Company",          items: [
             {
-              label: "من نحن",              href: "#about"},
+              label: "About Us",              href: "#about"},
             {
-              label: "المنتجات",              href: "#products"},
+              label: "Products",              href: "#products"},
           ],
         },
         {
-          title: "الدعم",          items: [
+          title: "Support",          items: [
             {
-              label: "اتصل بنا",              href: "#contact"},
+              label: "Contact Us",              href: "#contact"},
             {
-              label: "الأسئلة الشائعة",              href: "#faq"},
+              label: "FAQ",              href: "#faq"},
           ],
         },
         {
-          title: "قانوني",          items: [
+          title: "Legal",          items: [
             {
-              label: "سياسة الخصوصية",              href: "#"},
+              label: "Privacy Policy",              href: "#"},
             {
-              label: "شروط الاستخدام",              href: "#"},
+              label: "Terms of Use",              href: "#"},
           ],
         },
       ]}
